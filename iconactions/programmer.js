@@ -724,7 +724,8 @@
                     },
                     returnVarName: {
                         type: 'text',
-                        width: '3.4vw'
+                        width: '3.4vw',
+                        title: superFetchHook.lang('returnParamName')
                     },
                     resetVars: {
                         type: 'checkbox'
